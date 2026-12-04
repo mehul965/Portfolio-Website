@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mehul Kumar - Personal Portfolio</title>
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!-- custom css link (unchanged original stylesheet) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Minimal scoped additions matching existing vCard theme variables */
+    .resume-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    .resume-header .article-title {
+      margin-bottom: 0;
+    }
+
+    .resume-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--border-gradient-onyx);
+      color: var(--orange-yellow-crayola);
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: var(--fs-6);
+      font-weight: var(--fw-500);
+      box-shadow: var(--shadow-2);
+      position: relative;
+      z-index: 1;
+      transition: var(--transition-1);
+      cursor: pointer;
+    }
+
+    .resume-download-btn::before {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      background: var(--bg-gradient-jet);
+      border-radius: inherit;
+      z-index: -1;
+      transition: var(--transition-1);
+    }
+
+    .resume-download-btn:hover {
+      background: var(--bg-gradient-yellow-1);
+    }
+
+    .resume-download-btn:hover::before {
+      background: var(--bg-gradient-yellow-2);
+    }
+
+    .resume-download-btn ion-icon {
+      font-size: 18px;
+    }
+
+    .tech-badge-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--border-gradient-onyx);
+      padding: 18px 14px;
+      border-radius: 14px;
+      position: relative;
+      z-index: 1;
+      box-shadow: var(--shadow-2);
+      text-align: center;
+    }
+
+    .tech-badge-card::before {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      background: var(--bg-gradient-jet);
+      border-radius: inherit;
+      z-index: -1;
+    }
+
+    .tech-badge-card img {
+      width: 44px !important;
+      height: 44px;
+      object-fit: contain;
+      filter: none !important;
+      transition: transform 0.25s ease;
+    }
+
+    .tech-badge-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .tech-badge-card span {
+      color: var(--light-gray);
+      font-size: var(--fs-7);
+      font-weight: var(--fw-500);
+    }
+
+    .clients-item {
+      min-width: 130px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- #MAIN -->
+  <main>
+
+    <!-- #SIDEBAR -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Mehul Kumar" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Mehul Kumar">Mehul Kumar</h1>
+          <p class="title">C++ | DSA | Python</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:mehulkumar2k5@gmail.com" class="contact-link">mehulkumar2k5@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+919256606699" class="contact-link">+91 92566 06699</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="trophy-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">LeetCode</p>
+              <span class="contact-link">Knight (Top 4.8%)</span>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Jaipur, Rajasthan, India</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://github.com/mehul965" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/mehul965" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LeetCode">
+              <ion-icon name="code-slash-outline"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+    <!-- #main-content -->
+    <div class="main-content">
+
+      <!-- #NAVBAR -->
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <!-- #ABOUT -->
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I am a Computer Science undergraduate at Jagannath University, Jaipur, specializing in Machine Learning, Data Analytics, and Backend Engineering. I build end-to-end data-driven applications—from predictive risk and recommendation engines in Scikit-Learn and Streamlit to multi-agent RAG backends with FastAPI, MongoDB, and Docker.
+          </p>
+
+          <p>
+            Ranked as a LeetCode Knight (Top 4.8% globally with 450+ DSA problems solved), I combine strong algorithmic foundations with practical experience across Python web services, SQL analytics, MLflow experiment tracking, and interactive web applications.
+          </p>
+        </section>
+
+        <!-- service -->
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Backend & AI Systems icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend & Multi-Agent AI</h4>
+                <p class="service-item-text">
+                  Building asynchronous REST APIs with FastAPI, JWT auth, RAG pipelines, MongoDB, and Docker.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="Machine Learning & Analytics icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Machine Learning & Analytics</h4>
+                <p class="service-item-text">
+                  Developing classification, regression, and recommendation models with Scikit-Learn, Pandas, MLflow, and Streamlit.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="Algorithms & DSA icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Algorithms & DSA</h4>
+                <p class="service-item-text">
+                  LeetCode Knight (Top 4.12% globally, rating 1,919) solving complex problems in C, C++, and Python.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="Python Web Applications icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Python & Web Applications</h4>
+                <p class="service-item-text">
+                  Creating interactive web utilities and dashboards using Flask, Streamlit, HTML5, CSS3, and JavaScript.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!-- testimonials / highlights -->
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Key Highlights</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="LeetCode Knight" width="60" data-testimonials-avatar>
+                </figure>
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>LeetCode Knight Rank</h4>
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Achieved LeetCode Knight badge with a 1,919 contest rating, placing in the Top 4.12% of global competitors with 314+ solved problems and a 245-day coding streak.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-4.png" alt="Multi-Agent AI Architecture" width="60" data-testimonials-avatar>
+                </figure>
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Multi-Agent RAG Support System</h4>
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Architected an AI Customer Support Assistant featuring intent detection, specialized agent routing, RAG knowledge-base retrieval, FastAPI endpoints, JWT auth, MongoDB, and Docker Compose.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-2.png" alt="ML & Data Science Pipelines" width="60" data-testimonials-avatar>
+                </figure>
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>End-to-End ML Applications</h4>
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Built production-style ML pipelines for EMI financial risk prediction, tourism experience recommendations, and Zomato restaurant analytics using Scikit-Learn, MLflow, SQLite, and Streamlit.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-3.png" alt="Core CS Foundations" width="60" data-testimonials-avatar>
+                </figure>
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Strong CS & Security Foundations</h4>
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Certified by IIT Kharagpur (Software Testing, Programming in C) and Cisco Networking Academy (Cybersecurity), with strong grounding in OOP, DBMS, and Operating Systems.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!-- testimonials modal -->
+        <div class="modal-container" data-modal-container>
+          <div class="overlay" data-overlay></div>
+          <section class="testimonials-modal">
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Highlight" width="80" data-modal-img>
+              </figure>
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+            <div class="modal-content">
+              <h4 class="h3 modal-title" data-modal-title>LeetCode Knight Rank</h4>
+              <time datetime="2026-01-01">Competitive Programming & Engineering</time>
+              <div data-modal-text>
+                <p>
+                  Achieved LeetCode Knight badge placing in the Top 4.12% of competitive programmers globally.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Core Technologies (Replaced irrelevant stock logos with actual project technologies) -->
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Core Technologies</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                <span>Python</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI">
+                <span>FastAPI</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn">
+                <span>Scikit-Learn</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas">
+                <span>Pandas</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" alt="Streamlit">
+                <span>Streamlit</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                <span>MongoDB</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite & SQL">
+                <span>SQL & SQLite</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+                <span>Docker</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" style="filter: invert(1);">
+                <span>Flask</span>
+              </div>
+            </li>
+
+            <li class="clients-item">
+              <div class="tech-badge-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 & JS">
+                <span>HTML / CSS / JS</span>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!-- #RESUME -->
+      <article class="resume" data-page="resume">
+
+        <header class="resume-header">
+          <h2 class="h2 article-title">Resume</h2>
+
+          <!-- Automatic Resume Download Button -->
+          <a href="./assets/resume/Mehul_Kumar_Resume.pdf"
+             download="Mehul_Kumar_Resume.pdf"
+             class="resume-download-btn">
+            <ion-icon name="download-outline"></ion-icon>
+            <span>Download Resume</span>
+          </a>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Summer Intern — Labmentix</h4>
+              <span>Jun 2026 — Aug 2026 &bull; Jaipur, Rajasthan, India (Remote)</span>
+              <p class="timeline-text">
+                Worked on applied data analytics and machine learning solutions, building end-to-end predictive models, exploratory data analysis pipelines, and interactive dashboards.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Summer Intern — Prodigy InfoTech</h4>
+              <span>Jun 2026 — Jul 2026 &bull; Mumbai, Maharashtra, India (Remote)</span>
+              <p class="timeline-text">
+                Gained hands-on software development experience building practical applications, strengthening problem-solving workflows, and delivering structured project milestones.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Internship Trainee — Cisco Networking Academy</h4>
+              <span>Jun 2025 — Jul 2025 &bull; Bhopal, Madhya Pradesh, India (Remote)</span>
+              <p class="timeline-text">
+                Completed practical training in Cybersecurity Tools, network defense fundamentals, vulnerability analysis, and secure system practices.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Internship Trainee — Learn and Build</h4>
+              <span>Jul 2024 — Aug 2024 &bull; Jaipur, Rajasthan, India (Remote)</span>
+              <p class="timeline-text">
+                Completed a hands-on Python programming internship using Python and Pandas, building real-world utilities including a URL-to-QR Code Generator web application under industry mentorship.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Jagannath University, Jaipur</h4>
+              <span>Sep 2023 — Present &bull; Bachelor of Technology in Computer Science (CGPA: 8.11)</span>
+              <p class="timeline-text">
+                Coursework in Data Structures & Algorithms, Object-Oriented Programming (OOP), Database Management Systems (DBMS), and Operating Systems.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">St. Joseph Academy, Nalanda, Bihar</h4>
+              <span>Mar 2021 — Mar 2023 &bull; Senior Secondary (PCM) — 72%</span>
+              <p class="timeline-text">
+                Completed higher secondary education with Physics, Chemistry, and Mathematics.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="trophy-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Achievements & Certifications</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">LeetCode Knight Badge (Top 4.12% Globally)</h4>
+              <span>Rating: 1,919 &bull; Global Rank 35,127 of 879,441</span>
+              <p class="timeline-text">
+                Solved 314+ Data Structures & Algorithms problems (106 Easy, 146 Medium, 62 Hard), earned 12 LeetCode badges, and maintained a 245-day coding streak.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">IIT Kharagpur & Cisco Certifications</h4>
+              <span>NPTEL & Cisco Networking Academy</span>
+              <p class="timeline-text">
+                Software Testing (IIT Kharagpur), Problem Solving Through Programming in C (IIT Kharagpur), and Cybersecurity Certification Participant (Cisco Networking Academy).
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Data Structures & Algorithms (C / C++ / Python / Java)</h5>
+                <data value="95">95%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Machine Learning & Analytics (Scikit-Learn / Pandas / Streamlit / MLflow)</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Backend & Databases (FastAPI / Flask / MongoDB / SQLite / Docker)</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Frontend & Tools (HTML5 / CSS3 / JavaScript / Git)</h5>
+                <data value="85">85%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!-- #PORTFOLIO -->
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Machine Learning</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Full-Stack & AI</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Python Apps</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>Select category</div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Machine Learning</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Full-Stack & AI</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Python Apps</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <!-- 1. Tourism Experience Analytics -->
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/mehul965/Tourism-Experience-Analytics-Project" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-1.jpg" alt="Tourism Experience Analytics Project" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Tourism Experience Analytics</h3>
+                <p class="project-category">Machine Learning &bull; Python, Scikit-Learn, SQLite, Streamlit</p>
+
+              </a>
+            </li>
+
+            <!-- 2. EMI Predict AI -->
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/mehul965/EMIPredict-AI-" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-2.png" alt="EMI Predict AI" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">EMI Predict AI</h3>
+                <p class="project-category">Machine Learning &bull; Classification, Regression, MLflow, Streamlit</p>
+
+              </a>
+            </li>
+
+            <!-- 3. Zomato ML Project -->
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/mehul965/Zomato-ML-Project" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-3.jpg" alt="Zomato ML Project" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Zomato Restaurant ML Analytics</h3>
+                <p class="project-category">Machine Learning &bull; Python, Pandas, NLP & Predictive Modeling</p>
+
+              </a>
+            </li>
+
+            <!-- 4. Capstone Project (AI Customer Support Assistant) -->
+            <li class="project-item active" data-filter-item data-category="full-stack & ai">
+              <a href="https://github.com/mehul965/Capstone-Project" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-4.png" alt="AI Customer Support Assistant Capstone" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AI Customer Support Assistant (Capstone)</h3>
+                <p class="project-category">Full-Stack & AI &bull; FastAPI, RAG, JWT, MongoDB, Docker</p>
+
+              </a>
+            </li>
+
+            <!-- 5. URL to QR Code Converter -->
+            <li class="project-item active" data-filter-item data-category="python apps">
+              <a href="https://github.com/mehul965/URL-to-QR-code-converter" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-5.png" alt="URL to QR Code Converter" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">URL to QR Code Converter</h3>
+                <p class="project-category">Python Apps &bull; Python, Flask, QRCode, HTML/CSS</p>
+
+              </a>
+            </li>
+
+            <!-- 6. Hangman Game -->
+            <li class="project-item active" data-filter-item data-category="python apps">
+              <a href="https://github.com/mehul965/Hangman_game" target="_blank" rel="noopener noreferrer">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="logo-github"></ion-icon>
+                  </div>
+                  <img src="./assets/images/project-7.png" alt="Hangman Game" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Hangman Game</h3>
+                <p class="project-category">Python Apps &bull; Python Game Logic & CLI</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!-- #BLOG -->
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="https://github.com/mehul965/Capstone-Project" target="_blank" rel="noopener noreferrer">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-1.jpg" alt="Building Multi-Agent RAG Backends with FastAPI" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Full-Stack & AI</p>
+                    <span class="dot"></span>
+                    <time datetime="2026-06-15">Jun 15, 2026</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Building Multi-Agent RAG Backends with FastAPI</h3>
+                  <p class="blog-text">
+                    Structuring intent routing, specialized agents, JWT authentication, and MongoDB persistence in Docker.
+                  </p>
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://github.com/mehul965/EMIPredict-AI-" target="_blank" rel="noopener noreferrer">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="Tracking Dual ML Pipelines with MLflow & Streamlit" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Machine Learning</p>
+                    <span class="dot"></span>
+                    <time datetime="2026-05-10">May 10, 2026</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Financial Risk Modeling with MLflow & Streamlit</h3>
+                  <p class="blog-text">
+                    Combining classification and regression models to evaluate EMI eligibility and safe monthly limits.
+                  </p>
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://github.com/mehul965/Tourism-Experience-Analytics-Project" target="_blank" rel="noopener noreferrer">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="Recommendation Systems & SQL Analytics for Tourism" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Data Analytics</p>
+                    <span class="dot"></span>
+                    <time datetime="2026-04-02">Apr 02, 2026</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Collaborative Filtering & SQL Insights in Tourism</h3>
+                  <p class="blog-text">
+                    Combining SQLite analytics, visit-mode classification, and personalized attraction recommendations.
+                  </p>
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://github.com/mehul965" target="_blank" rel="noopener noreferrer">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="Reaching LeetCode Knight: Key DSA Patterns" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Algorithms</p>
+                    <span class="dot"></span>
+                    <time datetime="2026-01-15">Jan 15, 2026</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Reaching LeetCode Knight: Key DSA Patterns</h3>
+                  <p class="blog-text">
+                    Lessons learned reaching a 1,919 contest rating (Top 4.12% globally) across 314+ DSA problems.
+                  </p>
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <!-- #CONTACT -->
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227748.3825624477!2d75.65046970649679!3d26.88544791796718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396c4adf4c57e281%3A0xce1c63a0cf22e09!2sJaipur%2C%20Rajasthan%2C%20India!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="https://formspree.io/f/manpzlak" method="POST" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="name" class="form-input" placeholder="Full name" required data-form-input>
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- custom js link (unchanged original script) -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- ionicon link -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
